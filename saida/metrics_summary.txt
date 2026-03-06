@@ -1,0 +1,42 @@
+==============================
+        RESULTADO FINAL       
+==============================
+Modelo:     HistGradientBoostingClassifier
+Threshold:  0.0700
+
+Métricas (classe 1):
+  Precision: 0.4314
+  Recall:    0.9903
+  F1:        0.6010
+
+Resumo do teste:
+  Total amostras:      765
+  Positivos reais:     308
+  Positivos previstos: 707
+
+Matriz de Confusão (TN FP / FN TP):
+  TN=55  FP=402
+  FN=3  TP=305
+
+Best Params:
+  categorical_features: from_dtype
+  class_weight: None
+  early_stopping: auto
+  interaction_cst: None
+  l2_regularization: 0.5
+  learning_rate: 0.03
+  loss: log_loss
+  max_bins: 255
+  max_depth: 6
+  max_features: 1.0
+  max_iter: 400
+  max_leaf_nodes: 31
+  min_samples_leaf: 60
+  monotonic_cst: None
+  n_iter_no_change: 10
+  random_state: 42
+  scoring: loss
+  tol: 1e-07
+  validation_fraction: 0.1
+  verbose: 0
+  warm_start: False

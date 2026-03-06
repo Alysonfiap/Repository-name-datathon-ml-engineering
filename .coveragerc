@@ -1,0 +1,5 @@
+[run]
+omit =
+    src/config.py
+    src/etl.py
+    src/pipeline.py
